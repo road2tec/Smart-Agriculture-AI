@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+secrets.h
+mqtt/passwd
+mqtt/mosquitto.generated.conf
+logs/
+.run/
+.data/
+uploads/*
+!uploads/.gitkeep
+ai-service/models/clip-vit-base-patch32/
+ai-service/.ultralytics/

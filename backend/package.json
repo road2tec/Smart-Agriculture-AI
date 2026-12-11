@@ -1,0 +1,36 @@
+{
+  "name": "smart-agriculture-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "broker": "node src/broker.js",
+    "init-db": "node src/init-db.js",
+    "test": "node --test --test-concurrency=1 test/irrigation.test.js test/api.test.js"
+  },
+  "dependencies": {
+    "aedes": "^2.1.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^8.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.4",
+    "mqtt": "^5.17.0",
+    "multer": "^2.5.0",
+    "socket.io": "^4.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.4"
+  },
+  "overrides": {
+    "ws": "^8.23.2"
+  }
+}

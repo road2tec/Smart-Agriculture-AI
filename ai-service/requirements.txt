@@ -1,0 +1,16 @@
+# Tested on Windows 11 with Python 3.12. The PyPI torch wheel for Windows is CPU-only.
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.231
+transformers==5.27.0
+ai-edge-litert==2.4.1
+opencv-python==5.1.0.95
+numpy==2.5.4
+pillow==13.0.0
+fastapi==0.166.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+
+# tests
+pytest==9.2.0
+httpx==0.29.0

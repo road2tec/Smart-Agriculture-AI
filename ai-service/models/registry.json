@@ -1,0 +1,48 @@
+{
+  "locator": {
+    "name": "YOLO11n object detector (finds where the fruit is)",
+    "version": "ultralytics-assets-v8.3.0-yolo11n",
+    "file": "yolo11n.pt",
+    "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
+    "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "source": "https://github.com/ultralytics/assets",
+    "license": "AGPL-3.0 (Ultralytics). Trained on COCO."
+  },
+  "gate": {
+    "name": "CLIP ViT-B/32 (zero-shot fruit identification)",
+    "version": "openai/clip-vit-base-patch32@3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "repo": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "license": "MIT",
+    "dir": "clip-vit-base-patch32",
+    "files": [
+      "config.json",
+      "preprocessor_config.json",
+      "tokenizer_config.json",
+      "tokenizer.json",
+      "vocab.json",
+      "merges.txt",
+      "special_tokens_map.json",
+      "pytorch_model.bin"
+    ]
+  },
+  "apple": {
+    "name": "Apple fruit disease classifier (EfficientNet-B0, TFLite)",
+    "version": "thietnt-efficientnetb0-17class",
+    "file": "apple_efficientnet_b0.tflite",
+    "url": "https://huggingface.co/thietnt/Fruit_Disease_EfficientNetB0/resolve/main/model/EfficientNetB0_model.tflite",
+    "sha256": "c1db3e0a3b6ff0935301c0be3863e4ab8310c9f8f080bd813fabe1c8540eed72",
+    "labelsFile": "apple_efficientnet_b0_labels.txt",
+    "labelsUrl": "https://huggingface.co/thietnt/Fruit_Disease_EfficientNetB0/resolve/main/model/EfficientNetB0_model_labels.txt",
+    "labelsSha256": "5f1667b1d4c11a88ebf4fba7d6146813783da387b7a41d6714deca18c4ca1a60",
+    "source": "https://huggingface.co/thietnt/Fruit_Disease_EfficientNetB0",
+    "license": "MIT (model card)"
+  },
+  "condition": {
+    "name": "Apple and banana spoilage classifier (MobileNetV3-Large)",
+    "version": "freshchain-mobilenetv3-v1",
+    "file": "fruit_condition_mobilenetv3.pt",
+    "sha256": "392346acdf6a58e80bb8646477d98d84cd715312f15430c5d17bcfb74d532989",
+    "license": "Weights trained in the owner's FreshChain project. Training data: Carlosmg23/fruit-ripeness-12clases, CC BY 4.0."
+  }
+}
